@@ -1,0 +1,18 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#maindiv{
+    background: url(./images/pexels-polina-kovaleva-5717479.jpg) center center / cover no-repeat;
+    height: 100vh;
+}
+#home{
+    height: 100vh;
+    background: url(./images/bg\ landing.jpg) center center / cover no-repeat;
+
+}
+#todo-list .list-group-item{
+    border: none;
+}
